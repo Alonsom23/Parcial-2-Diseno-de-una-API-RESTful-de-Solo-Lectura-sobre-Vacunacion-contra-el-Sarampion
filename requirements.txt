@@ -1,0 +1,4 @@
+Flask==3.0.3 # O la versión más reciente
+requests==2.31.0 # O la versión más reciente
+python-dotenv==1.0.0 # O la versión más reciente
+pytest==8.2.2 # O la versión más reciente
